@@ -1,0 +1,25 @@
+version: '3'
+tasks:
+  install:
+    cmds:
+      - flutter pub get
+  fmt:
+    cmds:
+      - dart format lib test
+  lint:
+    cmds:
+      - flutter analyze
+  test:fast:
+    cmds:
+      - flutter test
+  test:
+    cmds:
+      - flutter test --coverage
+  audit:
+    cmds:
+      - python3 -c "import pathlib; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and p.suffix in ('.dart','.md','.toml','.yml','.yaml') and ('\u2014' in p.read_text(errors='ignore') or '\u2013' in p.read_text(errors='ignore'))]; assert not bad, bad; print('OK: 0 em/en-dashes')"
+  clean:
+    cmds:
+      - flutter clean
+  ci:
+    deps: [lint, test, audit]
