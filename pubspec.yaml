@@ -1,13 +1,14 @@
 name: pc_mobile_ssh_console
-description: PyCentric Mobile SSH & Remote Agent Console - Offline-first Flutter SSH console over NetBird WireGuard mesh
+description: PyCentric offline-first mobile SSH and tmux remote coding-agent console.
+publish_to: none
+version: 0.1.0+1
 environment:
-  sdk: ">=3.4.0 <4.0.0"
+  sdk: '>=3.4.0 <4.0.0'
 dependencies:
   flutter:
     sdk: flutter
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  test: ^1.25.0
 flutter:
   uses-material-design: true
