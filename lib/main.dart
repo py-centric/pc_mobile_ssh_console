@@ -2,7 +2,6 @@
 /// Wire-frame application demonstrating Hexagonal Architecture with mock adapters
 /// (zero external pub.dev packages - Flutter SDK only).
 
-// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:pc_mobile_ssh_console/pc_mobile_ssh_console.dart';
 
@@ -14,12 +13,9 @@ class PcMobileSshConsole extends StatefulWidget {
   State<PcMobileSshConsole> createState() => _PcMobileSshConsoleState();
 }
 
-class _PcMobileSshConsoleState extends State<PcMobileSshConsole>
-    with SingleTickerProviderStateMixin {
+class _PcMobileSshConsoleState extends State<PcMobileSshConsole> {
   late TriThemeMode _currentTheme;
-  late MeshDiscoveryPort _meshPort;
   late SessionControlPort _sessionPort;
-  late ApprovalPort _approvalPort;
   late AuditPort _auditPort;
   late PersistencePort _persistencePort;
 
@@ -35,13 +31,11 @@ class _PcMobileSshConsoleState extends State<PcMobileSshConsole>
 
   void _initializePorts() {
     // Driver ports wired to mock adapters (production would use real FFI bridges)
-    _meshPort = MeshDiscoveryAdapter();
     _persistencePort = SqlitePersistenceAdapter();
     _sessionPort = SessionControlAdapter(
       sshEngine: RustSshEngineAdapter(),
       keyStore: PlatformKeystoreAdapter(),
     );
-    _approvalPort = _MockApprovalPort();
     _auditPort = AuditAdapter(persistence: _persistencePort);
 
     // Load saved session profiles on startup
@@ -149,11 +143,9 @@ class _ConsoleDashboard extends StatefulWidget {
   State<_ConsoleDashboard> createState() => _ConsoleDashboardState();
 }
 
-class _ConsoleDashboardState extends State<_ConsoleDashboard>
-    with SingleTickerProviderStateMixin {
+class _ConsoleDashboardState extends State<_ConsoleDashboard> {
   late TriThemeMode _mode;
   late ScrollController _scroll;
-  SessionHandle? _activeSession;
 
   @override
   void initState() {
@@ -255,7 +247,7 @@ class _ConsoleDashboardState extends State<_ConsoleDashboard>
   }
 
   Future<void> _onConnect(SessionRecord session) async {
-    final handle = await widget.sessionPort.connect(
+    await widget.sessionPort.connect(
       Endpoint(
         host: session.host,
         port: session.port,
@@ -263,9 +255,6 @@ class _ConsoleDashboardState extends State<_ConsoleDashboard>
       ),
       session.id,
     );
-    setState(() {
-      _activeSession = handle;
-    });
     // Audit the connection event
     await widget.auditPort.export('json');
   }
@@ -355,128 +344,6 @@ class _SessionCard extends StatelessWidget {
   }
 }
 
-/// Approval workflow page for agent requests.
-class _ApprovalWorkflowPage extends StatelessWidget {
-  const _ApprovalWorkflowPage();
-
-  @override
-  Widget build(BuildContext context) {
-    final tri = TriTheme.of(TriThemeMode.dark);
-    final Color bg = tri.background;
-
-    return Scaffold(
-      appBar: AppBar(title: const Text('Approval Workflow')),
-      body: ColoredContainer(
-        color: bg,
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: StreamBuilder<ApprovalRequest>(
-            stream: _MockApprovalPort().approvalRequests,
-            builder: (context, snapshot) {
-              if (!snapshot.hasData) {
-                return Center(child: Text('No approval requests', style: TextStyle(color: tri.onBackground)));
-              }
-              final req = snapshot.data!;
-              return Card(
-                color: tri.surface,
-                child: Padding(
-                  padding: const EdgeInsets.all(12),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        'From: ${req.agentName}',
-                        style: TextStyle(color: tri.primary, fontWeight: FontWeight.bold),
-                      ),
-                      const SizedBox(height: 4),
-                      Text('Action: ${req.action}', style: TextStyle(color: tri.onScaffold)),
-                      const SizedBox(height: 4),
-                      Text('Summary: ${req.payloadSummary}', style: TextStyle(color: tri.onScaffold)),
-                      const SizedBox(height: 8),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: ElevatedButton(
-                              onPressed: () => _respond(context, req, ApprovalDecision.approve),
-                              child: const Text('Approve'),
-                            ),
-                          ),
-                          const SizedBox(width: 8),
-                          Expanded(
-                            child: ElevatedButton(
-                              onPressed: () => _respond(context, req, ApprovalDecision.reject),
-                              style: ElevatedButton.styleFrom(backgroundColor: tri.error),
-                              child: const Text('Reject'),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
-                ),
-              );
-            },
-          ),
-        ),
-      ),
-    );
-  }
-
-  void _respond(BuildContext context, ApprovalRequest req, ApprovalDecision decision) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('${decision.name} approval for ${req.agentName}')),
-    );
-  }
-}
-
-/// Audit log page for viewing terminal audit trail.
-class _AuditLogPage extends StatelessWidget {
-  const _AuditLogPage();
-
-  @override
-  Widget build(BuildContext context) {
-    final tri = TriTheme.of(TriThemeMode.dark);
-    final Color bg = tri.background;
-
-    return Scaffold(
-      appBar: AppBar(title: const Text('Audit Log')),
-      body: ColoredContainer(
-        color: bg,
-        child: Padding(
-          padding: const EdgeInsets.all(12),
-          child: StreamBuilder<AuditEntry>(
-            stream: _MockAuditStream().stream,
-            builder: (context, snapshot) {
-              if (!snapshot.hasData) {
-                return Center(child: Text('No audit entries', style: TextStyle(color: tri.onBackground)));
-              }
-              final entry = snapshot.data!;
-              return ListView(
-                children: [
-                  ListTile(
-                    title: Text(
-                      entry.eventType,
-                      style: TextStyle(color: tri.primary),
-                    ),
-                    subtitle: Text(
-                      '${entry.details} (${entry.zARcents}¢)',
-                      style: TextStyle(color: tri.onSurfaceVariant),
-                    ),
-                    trailing: Text(
-                      entry.timestamp.toString().split(' ').first,
-                      style: TextStyle(color: tri.onSurfaceVariant, fontSize: 10),
-                    ),
-                  ),
-                ],
-              );
-            },
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 // Mock approval port implementation.
 class _MockApprovalPort implements ApprovalPort {
   int _counter = 0;
@@ -502,24 +369,4 @@ class _MockApprovalPort implements ApprovalPort {
   Future<void> respond(ApprovalRequest req, ApprovalDecision decision) async {
     // Mock response
   }
-}
-
-// Mock audit stream for the audit log page.
-class _MockAuditStream {
-  int _counter = 0;
-
-  Stream<AuditEntry> get stream => Stream<AuditEntry>.periodic(
-    const Duration(seconds: 3),
-    (_) {
-      final idx = _counter++;
-      return AuditEntry(
-        id: 'audit_$idx',
-        sessionId: 'session_$idx',
-        eventType: ['connect', 'disconnect', 'command', 'file_write'][idx % 4],
-        details: 'Audit event description $idx',
-        zARcents: (idx % 100),
-        timestamp: DateTime.now().subtract(Duration(seconds: idx)),
-      );
-    },
-  );
 }

@@ -2,7 +2,6 @@
 /// Renders ANSI escape sequences and handles terminal input/output.
 
 import 'dart:async';
-import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:pc_mobile_ssh_console/domain/models.dart';

@@ -51,8 +51,8 @@ class NetBirdBridgeAdapter implements NetBirdPort {
   Future<Endpoint> resolve(String peerId) async {
     // Mock resolution: return a synthetic endpoint based on peer ID hash
     final code = peerId.codeUnits.fold(0, (a, b) => a ^ b);
-    final port = (22 + (code % 60000));
-    final host = '100.64.0.$((code % 254) + 1)';
+    final port = 22 + (code % 60000);
+    final host = '100.64.0.${(code % 254) + 1}';
     return Endpoint(host: host, port: port, fingerprint: '');
   }
 }
@@ -165,7 +165,7 @@ class AuditAdapter implements AuditPort {
 
   @override
   Future<void> export(String format) async {
-    final entries = await _persistence.queryAudit();
+    await _persistence.queryAudit();
     if (format == 'json') {
       // JSON export
       return;

@@ -2,8 +2,7 @@
 /// Supports Dark, Light, and High-Contrast AAA accessibility themes.
 /// Uses Color.fromARGB instead of deprecated withOpacity.
 
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart' hide Color;
+import 'package:flutter/material.dart';
 
 /// Tri-theme mode enumeration.
 enum TriThemeMode { dark, light, highContrastAAA, calm }
