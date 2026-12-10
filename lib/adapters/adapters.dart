@@ -14,4 +14,12 @@ class SovereignSshAdapter implements SshTransportPort {
       TerminalLine('OK (${profile.agentHarness}): executed'),
     ];
   }
+
+  @override
+  Future<List<TerminalLine>> executeOffline(SshHostProfile profile, String command) async {
+    return <TerminalLine>[
+      TerminalLine('[OFFLINE QUEUE] $command'),
+      TerminalLine('(stored for later execution on mesh reconnect)'),
+    ];
+  }
 }

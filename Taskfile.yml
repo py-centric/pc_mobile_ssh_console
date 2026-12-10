@@ -17,7 +17,8 @@ tasks:
       - flutter test --coverage
   audit:
     cmds:
-      - python3 -c "import pathlib; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and p.suffix in ('.dart','.md','.toml','.yml','.yaml') and ('\u2014' in p.read_text(errors='ignore') or '\u2013' in p.read_text(errors='ignore'))]; assert not bad, bad; print('OK: 0 em/en-dashes')"
+      - |
+        python3 -c "import pathlib; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and '.dart_tool' not in p.parts and 'build' not in p.parts and p.suffix in ('.dart','.md','.toml','.yml','.yaml') and ('\u2014' in p.read_text(errors='ignore') or '\u2013' in p.read_text(errors='ignore'))]; assert not bad, bad; print('OK: 0 em/en-dashes')"
   clean:
     cmds:
       - flutter clean

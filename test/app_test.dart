@@ -16,6 +16,28 @@ void main() {
     expect(blocked.first.isError, isTrue);
   });
 
+  test('SovereignSshAdapter queues offline commands and preserves host mesh metadata', () async {
+    final ssh = SovereignSshAdapter();
+    const profile = SshHostProfile(
+      id: '3',
+      label: 'Pi Workstation',
+      host: '100.64.0.21',
+      user: 'v',
+      tmuxSession: 'pi',
+      agentHarness: 'pi',
+      meshIp: '100.64.0.21',
+      latencyMs: 12,
+      status: 'connected',
+    );
+    expect(profile.isNetBirdMesh, isTrue);
+    expect(profile.latencyMs, 12);
+    expect(profile.status, 'connected');
+
+    final offline = await ssh.executeOffline(profile, 'pi --mode rpc');
+    expect(offline.first.text, contains('OFFLINE QUEUE'));
+    expect(offline.first.text, contains('pi --mode rpc'));
+  });
+
   testWidgets('SSH Console renders profiles and command bar', (tester) async {
     await tester.pumpWidget(const PycMobileSshApp());
     expect(find.text('PyCentric Mobile SSH Console'), findsOneWidget);

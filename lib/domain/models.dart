@@ -7,6 +7,9 @@ class SshHostProfile {
     required this.tmuxSession,
     this.port = 22,
     this.agentHarness = 'opencode',
+    this.meshIp = '',
+    this.latencyMs = 0,
+    this.status = 'disconnected',
   });
 
   final String id;
@@ -16,6 +19,9 @@ class SshHostProfile {
   final String tmuxSession;
   final int port;
   final String agentHarness;
+  final String meshIp;
+  final int latencyMs;
+  final String status;
 
   bool get isNetBirdMesh => host.startsWith('100.') || host.endsWith('.netbird.selfhosted');
 }

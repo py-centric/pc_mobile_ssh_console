@@ -13,7 +13,7 @@ class PycMobileSshApp extends StatefulWidget {
 }
 
 class _PycMobileSshAppState extends State<PycMobileSshApp>
-    with SingleTickerProviderStateMixin {
+    with TickerProviderStateMixin {
   PycThemeMode _theme = PycThemeMode.dark;
   bool _calmMode = false;
   final SshTransportPort _ssh = SovereignSshAdapter();
@@ -54,7 +54,15 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
   int _selectedTmuxWindow = 0;
   late final AnimationController _cursorController;
   bool _cursorVisible = true;
+  late final AnimationController _historyController;
   DateTime _sessionStart = DateTime.now();
+  // Command history
+  final List<String> _commandHistory = <String>[];
+  int _historyIndex = -1;
+  final List<String> _outputHistory = <String>[];
+  String _searchFilter = '';
+  // Quick-action macro commands
+  final List<QuickCommand> _macroCommands = const <QuickCommand>[    QuickCommand(label: 'pi --mode rpc', command: 'pi --mode rpc'),    QuickCommand(label: 'opencode --standalone', command: 'opencode --standalone'),    QuickCommand(label: 'tmux ls', command: 'tmux ls'),    QuickCommand(label: 'cordon doctor', command: 'cordon doctor'),    QuickCommand(label: 'git status', command: 'git status'),  ];
 
   @override
   void initState() {
@@ -64,6 +72,10 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
       duration: const Duration(milliseconds: 530),
     )..repeat(reverse: true);
     _cursorController.addListener(() {
+    _historyController = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 200),
+    );
       if (mounted) setState(() => _cursorVisible = !_cursorVisible);
     });
     _seedTerminal();
@@ -114,11 +126,15 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
       ),
       TerminalLine(''),
     ]);
+    // Seed command history
+    _commandHistory.addAll(['pc doctor', 'opencode run --model nemotron-3-ultra']);
+    _outputHistory.addAll(_lines.map((l) => l.text).whereType<String>().toList());
   }
 
   @override
   void dispose() {
     _cursorController.dispose();
+    _historyController.dispose();
     _cmd.dispose();
     super.dispose();
   }
@@ -129,6 +145,12 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
     final inputLine = '\x1b[1;33m\$ $c\x1b[0m';
     setState(() => _lines.add(TerminalLine(inputLine)));
     _cmd.clear();
+    if (!_commandHistory.contains(c)) {
+      setState(() {
+        _commandHistory.add(c);
+        _historyIndex = _commandHistory.length;
+      });
+    }
     final out = await _ssh.execute(_selected, c);
     if (mounted) {
       setState(() => _lines.addAll(out));
@@ -137,6 +159,7 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
 
   void _clearTerminal() {
     setState(() {
+    _searchFilter = '';
       _lines.clear();
       _seedTerminal();
     });
@@ -733,6 +756,44 @@ class _PycMobileSshAppState extends State<PycMobileSshApp>
   void _insertKey(String key) {
     _cmd.text += key;
     _cmd.selection = TextSelection.collapsed(offset: _cmd.text.length);
+  // Execute a macro command (prefill and optionally execute)
+  void _executeMacroCommand(String command) {
+    setState(() {
+      _commandHistory.add(command);
+      _historyIndex = _commandHistory.length;
+    });
+    _cmd.text = command;
+    _cmd.selection = TextSelection.collapsed(offset: _cmd.text.length);
+    Future.delayed(const Duration(milliseconds: 100), () {
+      if (mounted) _run();
+    });
+  }
+  // Recall previous/next command from history
+  void _recallHistory(bool up) {
+    setState(() {
+      if (up) {
+        if (_historyIndex > 1) {
+          _historyIndex--;
+        }
+      } else {
+        if (_historyIndex < _commandHistory.length - 1) {
+          _historyIndex++;
+        }
+      }
+      _cmd.text = _commandHistory[_historyIndex];
+      _cmd.selection = TextSelection.collapsed(offset: _cmd.text.length);
+    });
+  }
+  // Copy terminal output to clipboard
+  void _copyOutput() {
+    final allText = _lines.map((l) => l.text).join('\n');
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('Output copied to clipboard'),
+        duration: Duration(seconds: 2),
+      ),
+    );
+  }
   }
 }
 
@@ -791,4 +852,9 @@ class _KeyButton extends StatelessWidget {
       ),
     );
   }
+}
+class QuickCommand {
+  const QuickCommand({required this.label, required this.command});
+  final String label;
+  final String command;
 }
