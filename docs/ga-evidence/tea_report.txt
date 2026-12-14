@@ -1,0 +1,12 @@
+[http://127.0.0.1:4173/] PASS ✓ (0.00s)
+[http://127.0.0.1:4173/manifest.json] PASS ✓ (0.00s)
+[http://127.0.0.1:4173/flutter_bootstrap.js] PASS ✓ (0.00s)
+[http://127.0.0.1:4173/main.dart.js] PASS ✓ (0.01s)
+[http://127.0.0.1:4173/favicon.png] PASS ✓ (0.00s)
+[PASS] http://127.0.0.1:4173/ (status=Some(200))
+[PASS] http://127.0.0.1:4173/manifest.json (status=Some(200))
+[PASS] http://127.0.0.1:4173/flutter_bootstrap.js (status=Some(200))
+[PASS] http://127.0.0.1:4173/main.dart.js (status=Some(200))
+[PASS] http://127.0.0.1:4173/favicon.png (status=Some(200))
+
+=== PASSED === 5 passed, 0 failed in 0.02s

@@ -1,12 +1,12 @@
 {
-    "name": "pc_mobile_ssh_console",
-    "short_name": "pc_mobile_ssh_console",
+    "name": "PyCentric Mobile SSH Console",
+    "short_name": "PyCentric SSH",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#0B0F19",
+    "theme_color": "#5B21B6",
+    "description": "PyCentric Enterprise Bastion SSH Console for NetBird mesh fleets, hardware-backed Ed25519 keys, split-pane tmux, runbooks, and SFTP.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

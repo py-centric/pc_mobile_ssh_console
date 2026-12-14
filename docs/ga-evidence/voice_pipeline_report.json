@@ -1,0 +1,4714 @@
+{
+  "status": "NEEDS_USER_DECISION",
+  "passed_all_gates": false,
+  "scaffold": null,
+  "lint": {
+    "valid": false,
+    "issues": [
+      "Missing mandatory statutory keyword(s) in spoken dialogue: ['popia', 'recorded', 'quality', 'compliance']"
+    ],
+    "em_dash_violation_lines": [],
+    "total_turns": 7,
+    "speakers": [
+      "NARRATOR"
+    ],
+    "total_spoken_words": 138,
+    "clean_verbatim_reference": "Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet. Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics. NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners. In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics. The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail. Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs. Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference.",
+    "statutory_keywords_check": {
+      "popia": false,
+      "recorded": false,
+      "quality": false,
+      "compliance": false
+    },
+    "missing_statutory_keywords": [
+      "popia",
+      "recorded",
+      "quality",
+      "compliance"
+    ],
+    "wrylies_count": 0,
+    "wrylies_detected": [],
+    "unmapped_wrylies": [],
+    "south_african_lexicon_hits": [
+      "cordon",
+      "pycentric"
+    ],
+    "oov_words_using_g2p_scanner": {
+      "aaa": "ˌeɪˌeɪˈeɪ",
+      "across": "əkɹˈɑːs",
+      "actionable": "ˈækʃənəbəl",
+      "africa": "ˈæfɹɪkə",
+      "alongside": "ɐlˈɔŋsaɪd",
+      "ansi": "ˈænsi",
+      "approved": "ɐpɹˈuːvd",
+      "attempts": "ɐtˈɛmpts",
+      "backed": "bˈækt",
+      "banners": "bˈænɚz",
+      "bastion": "bˈæstiən",
+      "blocks": "blˈɑːks",
+      "browser": "bɹˈaʊzɚ",
+      "ca": "kˈɑː",
+      "cape": "kˈeɪp",
+      "certificates": "sɚtˈɪfɪkəts",
+      "chains": "ʧˈeɪnz",
+      "click": "klˈɪk",
+      "commands": "kəmˈændz",
+      "configs": "kənfˈɪɡz",
+      "console": "kˈɑːnsoʊl",
+      "contrast": "kˈɑːntɹæst",
+      "dark": "dˈɑːɹk",
+      "daylight": "dˈeɪlaɪt",
+      "diagnostics": "dˌaɪəɡnˈɑːstɪks",
+      "directly": "dᵻɹˈɛktli",
+      "ed25519": "ˈɛd twˈɛnti fˈaɪv θˈaʊzənd fˈaɪvhˈʌndɹɪd nˈaɪntiːn",
+      "edge": "ˈɛʤ",
+      "encrypted": "ɛŋkɹˈɪptᵻd",
+      "enforcement": "ɛnfˈɔːɹsmənt",
+      "enterprise": "ˈɛntɚpɹˌaɪz",
+      "error": "ˈɛɹɚ",
+      "europe": "jˈʊɹɹəp",
+      "execute": "ˈɛksᵻkjˌuːt",
+      "filter": "fˈɪltɚ",
+      "finally": "fˈaɪnəli",
+      "fleet": "flˈiːt",
+      "gate": "ɡˈeɪt",
+      "hardware": "hˈɑːɹdwɛɹ",
+      "host": "hˈoʊst",
+      "immutable": "ɪmjˈuːɾəbəl",
+      "instant": "ˈɪnstənt",
+      "interactive": "ˌɪntɚɹˈæktɪv",
+      "inventory": "ˈɪnvəntˌɔːɹi",
+      "ip": "ˌaɪpˈiː",
+      "ivory": "ˈaɪvɚɹi",
+      "jump": "ʤˈʌmp",
+      "key": "kˈiː",
+      "keyboard": "kˈiːbɔːɹd",
+      "keys": "kˈiːz",
+      "launch": "lˈɑːnʧ",
+      "live": "lˈaɪv",
+      "lived": "lˈɪvd",
+      "mesh": "mˈɛʃ",
+      "metrics": "mˈɛtɹɪks",
+      "mobile": "mˈoʊbəl",
+      "netbird": "nˈɛtbɜːd",
+      "obsidian": "əbsˈɪdiən",
+      "operational": "ˌɑːpɚɹˈeɪʃənəl",
+      "operators": "ˈɑːpɚɹˌeɪɾɚz",
+      "panes": "pˈeɪnz",
+      "policies": "pˈɑːlɪsiz",
+      "policy": "pˈɑːlɪsi",
+      "pre": "pɹˈiː",
+      "previews": "pɹˈiːvjuːz",
+      "production": "pɹədˈʌkʃən",
+      "public": "pˈʌblɪk",
+      "reference": "ɹˈɛfɹəns",
+      "remote": "ɹᵻmˈoʊt",
+      "renews": "ɹᵻnˈuːz",
+      "royal": "ɹˈɔɪəl",
+      "runbooks": "ɹˈʌnbʊks",
+      "sandbox": "sˈændbɑːks",
+      "settings": "sˈɛɾɪŋz",
+      "sftp": "ˌɛsˌɛftˌiːpˈiː",
+      "shortcuts": "ʃˈɔːɹtkʌts",
+      "side": "sˈaɪd",
+      "south": "sˈaʊθ",
+      "split": "splˈɪt",
+      "ssh": "ˌɛsˌɛsˈeɪʧ",
+      "staging": "stˈeɪʤɪŋ",
+      "tabs": "tˈæbz",
+      "tabular": "tˈæbjʊlɚ",
+      "terminal": "tˈɜːmɪnəl",
+      "tmux": "tˈiːmˈʌks",
+      "town": "tˈaʊn",
+      "tracks": "tɹˈæks",
+      "trail": "tɹˈeɪl",
+      "transitions": "tɹænsˈɪʃənz",
+      "untrusted": "ʌntɹˈʌstᵻd",
+      "vault": "vˈɔlt",
+      "violet": "vˈaɪəlɪt",
+      "window": "wˈɪndoʊ",
+      "yubikey": "jˈuːbaɪki"
+    },
+    "suggested_custom_dictionary_stubs": {
+      "aaa": "ˌeɪˌeɪˈeɪ",
+      "across": "əkɹˈɑːs",
+      "actionable": "ˈækʃənəbəl",
+      "africa": "ˈæfɹɪkə",
+      "alongside": "ɐlˈɔŋsaɪd",
+      "ansi": "ˈænsi",
+      "approved": "ɐpɹˈuːvd",
+      "attempts": "ɐtˈɛmpts",
+      "backed": "bˈækt",
+      "banners": "bˈænɚz",
+      "bastion": "bˈæstiən",
+      "blocks": "blˈɑːks",
+      "browser": "bɹˈaʊzɚ",
+      "ca": "kˈɑː",
+      "cape": "kˈeɪp",
+      "certificates": "sɚtˈɪfɪkəts",
+      "chains": "ʧˈeɪnz",
+      "click": "klˈɪk",
+      "commands": "kəmˈændz",
+      "configs": "kənfˈɪɡz",
+      "console": "kˈɑːnsoʊl",
+      "contrast": "kˈɑːntɹæst",
+      "dark": "dˈɑːɹk",
+      "daylight": "dˈeɪlaɪt",
+      "diagnostics": "dˌaɪəɡnˈɑːstɪks",
+      "directly": "dᵻɹˈɛktli",
+      "ed25519": "ˈɛd twˈɛnti fˈaɪv θˈaʊzənd fˈaɪvhˈʌndɹɪd nˈaɪntiːn",
+      "edge": "ˈɛʤ",
+      "encrypted": "ɛŋkɹˈɪptᵻd",
+      "enforcement": "ɛnfˈɔːɹsmənt",
+      "enterprise": "ˈɛntɚpɹˌaɪz",
+      "error": "ˈɛɹɚ",
+      "europe": "jˈʊɹɹəp",
+      "execute": "ˈɛksᵻkjˌuːt",
+      "filter": "fˈɪltɚ",
+      "finally": "fˈaɪnəli",
+      "fleet": "flˈiːt",
+      "gate": "ɡˈeɪt",
+      "hardware": "hˈɑːɹdwɛɹ",
+      "host": "hˈoʊst",
+      "immutable": "ɪmjˈuːɾəbəl",
+      "instant": "ˈɪnstənt",
+      "interactive": "ˌɪntɚɹˈæktɪv",
+      "inventory": "ˈɪnvəntˌɔːɹi",
+      "ip": "ˌaɪpˈiː",
+      "ivory": "ˈaɪvɚɹi",
+      "jump": "ʤˈʌmp",
+      "key": "kˈiː",
+      "keyboard": "kˈiːbɔːɹd",
+      "keys": "kˈiːz",
+      "launch": "lˈɑːnʧ",
+      "live": "lˈaɪv",
+      "lived": "lˈɪvd",
+      "mesh": "mˈɛʃ",
+      "metrics": "mˈɛtɹɪks",
+      "mobile": "mˈoʊbəl",
+      "netbird": "nˈɛtbɜːd",
+      "obsidian": "əbsˈɪdiən",
+      "operational": "ˌɑːpɚɹˈeɪʃənəl",
+      "operators": "ˈɑːpɚɹˌeɪɾɚz",
+      "panes": "pˈeɪnz",
+      "policies": "pˈɑːlɪsiz",
+      "policy": "pˈɑːlɪsi",
+      "pre": "pɹˈiː",
+      "previews": "pɹˈiːvjuːz",
+      "production": "pɹədˈʌkʃən",
+      "public": "pˈʌblɪk",
+      "reference": "ɹˈɛfɹəns",
+      "remote": "ɹᵻmˈoʊt",
+      "renews": "ɹᵻnˈuːz",
+      "royal": "ɹˈɔɪəl",
+      "runbooks": "ɹˈʌnbʊks",
+      "sandbox": "sˈændbɑːks",
+      "settings": "sˈɛɾɪŋz",
+      "sftp": "ˌɛsˌɛftˌiːpˈiː",
+      "shortcuts": "ʃˈɔːɹtkʌts",
+      "side": "sˈaɪd",
+      "south": "sˈaʊθ",
+      "split": "splˈɪt",
+      "ssh": "ˌɛsˌɛsˈeɪʧ",
+      "staging": "stˈeɪʤɪŋ",
+      "tabs": "tˈæbz",
+      "tabular": "tˈæbjʊlɚ",
+      "terminal": "tˈɜːmɪnəl",
+      "tmux": "tˈiːmˈʌks",
+      "town": "tˈaʊn",
+      "tracks": "tɹˈæks",
+      "trail": "tɹˈeɪl",
+      "transitions": "tɹænsˈɪʃənz",
+      "untrusted": "ʌntɹˈʌstᵻd",
+      "vault": "vˈɔlt",
+      "violet": "vˈaɪəlɪt",
+      "window": "wˈɪndoʊ",
+      "yubikey": "jˈuːbaɪki"
+    },
+    "turns_breakdown": [
+      {
+        "turn_index": 0,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet."
+      },
+      {
+        "turn_index": 1,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics."
+      },
+      {
+        "turn_index": 2,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners."
+      },
+      {
+        "turn_index": 3,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics."
+      },
+      {
+        "turn_index": 4,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail."
+      },
+      {
+        "turn_index": 5,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs."
+      },
+      {
+        "turn_index": 6,
+        "speaker": "NARRATOR",
+        "emotion": "neutral",
+        "cadence": "natural",
+        "speaking_rate": 1.0,
+        "pitch_semitones": 0.0,
+        "breath_cues": [],
+        "pause_cues_ms": [],
+        "tool_cues": [],
+        "clean_text": "Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference."
+      }
+    ]
+  },
+  "lexicon": {
+    "input_text": "Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet. Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics. NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners. In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics. The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail. Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs. Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference.",
+    "custom_dictionary_entries_applied": {},
+    "saved_dictionary_path": null,
+    "full_phonemized_ipa": "wˈɛlkʌm tə ðə paɪˈsɛntɹɪk mˈoʊbəl ˌɛsˌɛsˈeɪʧ kˈɑːnsoʊl, ɐn ˈɛntɚpɹˌaɪz flˈiːt bˈæstiən bˈɪlt ɪn əbsˈɪdiən dˈɑːɹk ænd ɹˈɔɪəl vˈaɪəlɪt. ˈɑːpɚɹˌeɪɾɚz lˈɑːnʧ dᵻɹˈɛktli ˌɪntʊ ɐn ˈænsi ˌɪntɚɹˈæktɪv tˈɜːmɪnəl wɪð sˈaɪdbaɪsˈaɪd splˈɪt pˈeɪnz, tˈiːmˈʌks wˈɪndoʊ tˈæbz, ænd lˈaɪv ˈkɔːɹdən fˈaɪvɡˈeɪt sˈændbɑːks dˌaɪəɡnˈɑːstɪks. nˈɛt bˈɜːd mˈɛʃ pˈɑːlɪsi ɛnfˈɔːɹsmənt blˈɑːks ʌntɹˈʌstᵻd pˈʌblɪk ˌaɪpˈiː ɐtˈɛmpts ɪmˈiːdɪətli wɪð ˈækʃənəbəl ˈɛɹɚ bˈænɚz. ɪn hˈoʊst ˈɪnvəntˌɔːɹi, tˈiːmz fˈɪltɚ pɹədˈʌkʃən sˈaʊθ ˈæfɹɪkə, stˈeɪʤɪŋ jˈʊɹɹəp, ænd ˈɛʤ kˈeɪp tˈaʊn pɹˈoʊfaɪlz wɪð bˈæstiən ʤˈʌmp ʧˈeɪnz ænd tˈæbjʊlɚ lˈeɪtənsi mˈɛtɹɪks. ðə sˈɛʃən ænd kˈiː vˈɔlt tɹˈæks hˈɑːɹdwɛɹbˈækt jˈuːbaɪ kˈiː ˈɛd twˈɛnti fˈaɪv θˈaʊzənd fˈaɪvhˈʌndɹɪd nˈaɪntiːn kˈiːz, ɹᵻnˈuːz ʃˈɔːɹtlˈɪvd bˈæstiən sˌiːˈeɪ sɚtˈɪfɪkəts, ænd ɹˈɛkɚdz ɐn ɪmjˈuːɾəbəl ˈɔːdɪt tɹˈeɪl. pɹˈiːɐpɹˈuːvd ɹˈʌnbʊks ˈɛksᵻkjˌuːt ˈɔːdɪɾᵻd ˌɑːpɚɹˈeɪʃənəl kəmˈændz ɪn wˈʌn klˈɪk, wˌaɪl ðɪ ɛŋkɹˈɪptᵻd ˌɛsˌɛftˌiːpˈiː bɹˈaʊzɚ pɹˈiːvjuːz ɹᵻmˈoʊt pˈɑːlɪsiz ænd kənfˈɪɡz. fˈaɪnəli, kˈɑːnsoʊl sˈɛɾɪŋz səpˈɔːɹt ˈɪnstənt tɹænsˈɪʃənz əkɹˌɑːs əbsˈɪdiən dˈɑːɹk, dˈeɪlaɪt ˈaɪvɚɹi, ænd hˈaɪ kˈɑːntɹæst ˌeɪˌeɪˈeɪ θˈiːmz ɐlˈɔŋsaɪd ɐ fˈʊl kˈiːbɔːɹd ʃˈɔːɹtkʌts ɹˈɛfɹəns.",
+    "kokoro_token_ids": [
+      0,
+      65,
+      156,
+      86,
+      54,
+      53,
+      138,
+      55,
+      16,
+      62,
+      83,
+      16,
+      81,
+      83,
+      16,
+      58,
+      43,
+      102,
+      61,
+      156,
+      86,
+      56,
+      62,
+      123,
+      102,
+      53,
+      16,
+      55,
+      156,
+      57,
+      135,
+      44,
+      83,
+      54,
+      16,
+      157,
+      86,
+      61,
+      157,
+      86,
+      61,
+      156,
+      47,
+      102,
+      133,
+      16,
+      53,
+      156,
+      69,
+      158,
+      56,
+      61,
+      57,
+      135,
+      54,
+      3,
+      16,
+      70,
+      56,
+      16,
+      156,
+      86,
+      56,
+      62,
+      85,
+      58,
+      123,
+      157,
+      43,
+      102,
+      68,
+      16,
+      48,
+      54,
+      156,
+      51,
+      158,
+      62,
+      16,
+      44,
+      156,
+      72,
+      61,
+      62,
+      51,
+      83,
+      56,
+      16,
+      44,
+      156,
+      102,
+      54,
+      62,
+      16,
+      102,
+      56,
+      16,
+      83,
+      44,
+      61,
+      156,
+      102,
+      46,
+      51,
+      83,
+      56,
+      16,
+      46,
+      156,
+      69,
+      158,
+      123,
+      53,
+      16,
+      72,
+      56,
+      46,
+      16,
+      123,
+      156,
+      76,
+      102,
+      83,
+      54,
+      16,
+      64,
+      156,
+      43,
+      102,
+      83,
+      54,
+      102,
+      62,
+      4,
+      16,
+      156,
+      69,
+      158,
+      58,
+      85,
+      123,
+      157,
+      47,
+      102,
+      125,
+      85,
+      68,
+      16,
+      54,
+      156,
+      69,
+      158,
+      56,
+      133,
+      16,
+      46,
+      177,
+      123,
+      156,
+      86,
+      53,
+      62,
+      54,
+      51,
+      16,
+      157,
+      102,
+      56,
+      62,
+      135,
+      16,
+      70,
+      56,
+      16,
+      156,
+      72,
+      56,
+      61,
+      51,
+      16,
+      157,
+      102,
+      56,
+      62,
+      85,
+      123,
+      156,
+      72,
+      53,
+      62,
+      102,
+      64,
+      16,
+      62,
+      156,
+      87,
+      158,
+      55,
+      102,
+      56,
+      83,
+      54,
+      16,
+      65,
+      102,
+      81,
+      16,
+      61,
+      156,
+      43,
+      102,
+      46,
+      44,
+      43,
+      102,
+      61,
+      156,
+      43,
+      102,
+      46,
+      16,
+      61,
+      58,
+      54,
+      156,
+      102,
+      62,
+      16,
+      58,
+      156,
+      47,
+      102,
+      56,
+      68,
+      3,
+      16,
+      62,
+      156,
+      51,
+      158,
+      55,
+      156,
+      138,
+      53,
+      61,
+      16,
+      65,
+      156,
+      102,
+      56,
+      46,
+      57,
+      135,
+      16,
+      62,
+      156,
+      72,
+      44,
+      68,
+      3,
+      16,
+      72,
+      56,
+      46,
+      16,
+      54,
+      156,
+      43,
+      102,
+      64,
+      16,
+      53,
+      156,
+      76,
+      158,
+      123,
+      46,
+      83,
+      56,
+      16,
+      48,
+      156,
+      43,
+      102,
+      64,
+      92,
+      156,
+      47,
+      102,
+      62,
+      16,
+      61,
+      156,
+      72,
+      56,
+      46,
+      44,
+      69,
+      158,
+      53,
+      61,
+      16,
+      46,
+      157,
+      43,
+      102,
+      83,
+      92,
+      56,
+      156,
+      69,
+      158,
+      61,
+      62,
+      102,
+      53,
+      61,
+      4,
+      16,
+      56,
+      156,
+      86,
+      62,
+      16,
+      44,
+      156,
+      87,
+      158,
+      46,
+      16,
+      55,
+      156,
+      86,
+      131,
+      16,
+      58,
+      156,
+      69,
+      158,
+      54,
+      102,
+      61,
+      51,
+      16,
+      86,
+      56,
+      48,
+      156,
+      76,
+      158,
+      123,
+      61,
+      55,
+      83,
+      56,
+      62,
+      16,
+      44,
+      54,
+      156,
+      69,
+      158,
+      53,
+      61,
+      16,
+      138,
+      56,
+      62,
+      123,
+      156,
+      138,
+      61,
+      62,
+      177,
+      46,
+      16,
+      58,
+      156,
+      138,
+      44,
+      54,
+      102,
+      53,
+      16,
+      157,
+      43,
+      102,
+      58,
+      156,
+      51,
+      158,
+      16,
+      70,
+      62,
+      156,
+      86,
+      55,
+      58,
+      62,
+      61,
+      16,
+      102,
+      55,
+      156,
+      51,
+      158,
+      46,
+      102,
+      83,
+      62,
+      54,
+      51,
+      16,
+      65,
+      102,
+      81,
+      16,
+      156,
+      72,
+      53,
+      131,
+      83,
+      56,
+      83,
+      44,
+      83,
+      54,
+      16,
+      156,
+      86,
+      123,
+      85,
+      16,
+      44,
+      156,
+      72,
+      56,
+      85,
+      68,
+      4,
+      16,
+      102,
+      56,
+      16,
+      50,
+      156,
+      57,
+      135,
+      61,
+      62,
+      16,
+      156,
+      102,
+      56,
+      64,
+      83,
+      56,
+      62,
+      157,
+      76,
+      158,
+      123,
+      51,
+      3,
+      16,
+      62,
+      156,
+      51,
+      158,
+      55,
+      68,
+      16,
+      48,
+      156,
+      102,
+      54,
+      62,
+      85,
+      16,
+      58,
+      123,
+      83,
+      46,
+      156,
+      138,
+      53,
+      131,
+      83,
+      56,
+      16,
+      61,
+      156,
+      43,
+      135,
+      119,
+      16,
+      156,
+      72,
+      48,
+      123,
+      102,
+      53,
+      83,
+      3,
+      16,
+      61,
+      62,
+      156,
+      47,
+      102,
+      82,
+      102,
+      112,
+      16,
+      52,
+      156,
+      135,
+      123,
+      123,
+      83,
+      58,
+      3,
+      16,
+      72,
+      56,
+      46,
+      16,
+      156,
+      86,
+      82,
+      16,
+      53,
+      156,
+      47,
+      102,
+      58,
+      16,
+      62,
+      156,
+      43,
+      135,
+      56,
+      16,
+      58,
+      123,
+      156,
+      57,
+      135,
+      48,
+      43,
+      102,
+      54,
+      68,
+      16,
+      65,
+      102,
+      81,
+      16,
+      44,
+      156,
+      72,
+      61,
+      62,
+      51,
+      83,
+      56,
+      16,
+      82,
+      156,
+      138,
+      55,
+      58,
+      16,
+      133,
+      156,
+      47,
+      102,
+      56,
+      68,
+      16,
+      72,
+      56,
+      46,
+      16,
+      62,
+      156,
+      72,
+      44,
+      52,
+      135,
+      54,
+      85,
+      16,
+      54,
+      156,
+      47,
+      102,
+      62,
+      83,
+      56,
+      61,
+      51,
+      16,
+      55,
+      156,
+      86,
+      62,
+      123,
+      102,
+      53,
+      61,
+      4,
+      16,
+      81,
+      83,
+      16,
+      61,
+      156,
+      86,
+      131,
+      83,
+      56,
+      16,
+      72,
+      56,
+      46,
+      16,
+      53,
+      156,
+      51,
+      158,
+      16,
+      64,
+      156,
+      76,
+      54,
+      62,
+      16,
+      62,
+      123,
+      156,
+      72,
+      53,
+      61,
+      16,
+      50,
+      156,
+      69,
+      158,
+      123,
+      46,
+      65,
+      86,
+      123,
+      44,
+      156,
+      72,
+      53,
+      62,
+      16,
+      52,
+      156,
+      63,
+      158,
+      44,
+      43,
+      102,
+      16,
+      53,
+      156,
+      51,
+      158,
+      16,
+      156,
+      86,
+      46,
+      16,
+      62,
+      65,
+      156,
+      86,
+      56,
+      62,
+      51,
+      16,
+      48,
+      156,
+      43,
+      102,
+      64,
+      16,
+      119,
+      156,
+      43,
+      135,
+      68,
+      83,
+      56,
+      46,
+      16,
+      48,
+      156,
+      43,
+      102,
+      64,
+      50,
+      156,
+      138,
+      56,
+      46,
+      123,
+      102,
+      46,
+      16,
+      56,
+      156,
+      43,
+      102,
+      56,
+      62,
+      51,
+      158,
+      56,
+      16,
+      53,
+      156,
+      51,
+      158,
+      68,
+      3,
+      16,
+      123,
+      177,
+      56,
+      156,
+      63,
+      158,
+      68,
+      16,
+      131,
+      156,
+      76,
+      158,
+      123,
+      62,
+      54,
+      156,
+      102,
+      64,
+      46,
+      16,
+      44,
+      156,
+      72,
+      61,
+      62,
+      51,
+      83,
+      56,
+      16,
+      61,
+      157,
+      51,
+      158,
+      156,
+      47,
+      102,
+      16,
+      61,
+      85,
+      62,
+      156,
+      102,
+      48,
+      102,
+      53,
+      83,
+      62,
+      61,
+      3,
+      16,
+      72,
+      56,
+      46,
+      16,
+      123,
+      156,
+      86,
+      53,
+      85,
+      46,
+      68,
+      16,
+      70,
+      56,
+      16,
+      102,
+      55,
+      52,
+      156,
+      63,
+      158,
+      125,
+      83,
+      44,
+      83,
+      54,
+      16,
+      156,
+      76,
+      158,
+      46,
+      102,
+      62,
+      16,
+      62,
+      123,
+      156,
+      47,
+      102,
+      54,
+      4,
+      16,
+      58,
+      123,
+      156,
+      51,
+      158,
+      70,
+      58,
+      123,
+      156,
+      63,
+      158,
+      64,
+      46,
+      16,
+      123,
+      156,
+      138,
+      56,
+      44,
+      135,
+      53,
+      61,
+      16,
+      156,
+      86,
+      53,
+      61,
+      177,
+      53,
+      52,
+      157,
+      63,
+      158,
+      62,
+      16,
+      156,
+      76,
+      158,
+      46,
+      102,
+      125,
+      177,
+      46,
+      16,
+      157,
+      69,
+      158,
+      58,
+      85,
+      123,
+      156,
+      47,
+      102,
+      131,
+      83,
+      56,
+      83,
+      54,
+      16,
+      53,
+      83,
+      55,
+      156,
+      72,
+      56,
+      46,
+      68,
+      16,
+      102,
+      56,
+      16,
+      65,
+      156,
+      138,
+      56,
+      16,
+      53,
+      54,
+      156,
+      102,
+      53,
+      3,
+      16,
+      65,
+      157,
+      43,
+      102,
+      54,
+      16,
+      81,
+      102,
+      16,
+      86,
+      112,
+      53,
+      123,
+      156,
+      102,
+      58,
+      62,
+      177,
+      46,
+      16,
+      157,
+      86,
+      61,
+      157,
+      86,
+      48,
+      62,
+      157,
+      51,
+      158,
+      58,
+      156,
+      51,
+      158,
+      16,
+      44,
+      123,
+      156,
+      43,
+      135,
+      68,
+      85,
+      16,
+      58,
+      123,
+      156,
+      51,
+      158,
+      64,
+      52,
+      63,
+      158,
+      68,
+      16,
+      123,
+      177,
+      55,
+      156,
+      57,
+      135,
+      62,
+      16,
+      58,
+      156,
+      69,
+      158,
+      54,
+      102,
+      61,
+      51,
+      68,
+      16,
+      72,
+      56,
+      46,
+      16,
+      53,
+      83,
+      56,
+      48,
+      156,
+      102,
+      92,
+      68,
+      4,
+      16,
+      48,
+      156,
+      43,
+      102,
+      56,
+      83,
+      54,
+      51,
+      3,
+      16,
+      53,
+      156,
+      69,
+      158,
+      56,
+      61,
+      57,
+      135,
+      54,
+      16,
+      61,
+      156,
+      86,
+      125,
+      102,
+      112,
+      68,
+      16,
+      61,
+      83,
+      58,
+      156,
+      76,
+      158,
+      123,
+      62,
+      16,
+      156,
+      102,
+      56,
+      61,
+      62,
+      83,
+      56,
+      62,
+      16,
+      62,
+      123,
+      72,
+      56,
+      61,
+      156,
+      102,
+      131,
+      83,
+      56,
+      68,
+      16,
+      83,
+      53,
+      123,
+      157,
+      69,
+      158,
+      61,
+      16,
+      83,
+      44,
+      61,
+      156,
+      102,
+      46,
+      51,
+      83,
+      56,
+      16,
+      46,
+      156,
+      69,
+      158,
+      123,
+      53,
+      3,
+      16,
+      46,
+      156,
+      47,
+      102,
+      54,
+      43,
+      102,
+      62,
+      16,
+      156,
+      43,
+      102,
+      64,
+      85,
+      123,
+      51,
+      3,
+      16,
+      72,
+      56,
+      46,
+      16,
+      50,
+      156,
+      43,
+      102,
+      16,
+      53,
+      156,
+      69,
+      158,
+      56,
+      62,
+      123,
+      72,
+      61,
+      62,
+      16,
+      157,
+      47,
+      102,
+      157,
+      47,
+      102,
+      156,
+      47,
+      102,
+      16,
+      119,
+      156,
+      51,
+      158,
+      55,
+      68,
+      16,
+      70,
+      54,
+      156,
+      76,
+      112,
+      61,
+      43,
+      102,
+      46,
+      16,
+      70,
+      16,
+      48,
+      156,
+      135,
+      54,
+      16,
+      53,
+      156,
+      51,
+      158,
+      44,
+      76,
+      158,
+      123,
+      46,
+      16,
+      131,
+      156,
+      76,
+      158,
+      123,
+      62,
+      53,
+      138,
+      62,
+      61,
+      16,
+      123,
+      156,
+      86,
+      48,
+      123,
+      83,
+      56,
+      61,
+      4,
+      0
+    ],
+    "token_count": 1179,
+    "word_lookup_trace": [
+      {
+        "word": "welcome",
+        "source": "common_english_ipa",
+        "ipa": "wˈɛlkʌm",
+        "kokoro_token_ids": [
+          0,
+          65,
+          156,
+          86,
+          54,
+          53,
+          138,
+          55,
+          0
+        ]
+      },
+      {
+        "word": "to",
+        "source": "common_english_ipa",
+        "ipa": "tuː",
+        "kokoro_token_ids": [
+          0,
+          62,
+          63,
+          158,
+          0
+        ]
+      },
+      {
+        "word": "the",
+        "source": "common_english_ipa",
+        "ipa": "ðə",
+        "kokoro_token_ids": [
+          0,
+          81,
+          83,
+          0
+        ]
+      },
+      {
+        "word": "pycentric",
+        "source": "south_african_lexicon",
+        "ipa": "paɪˈsɛntɹɪk",
+        "kokoro_token_ids": [
+          0,
+          58,
+          43,
+          102,
+          61,
+          156,
+          86,
+          56,
+          62,
+          123,
+          102,
+          53,
+          0
+        ]
+      },
+      {
+        "word": "mobile",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "mˈoʊbəl",
+        "kokoro_token_ids": [
+          0,
+          55,
+          156,
+          57,
+          135,
+          44,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "ssh",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌɛsˌɛsˈeɪʧ",
+        "kokoro_token_ids": [
+          0,
+          157,
+          86,
+          61,
+          157,
+          86,
+          61,
+          156,
+          47,
+          102,
+          133,
+          0
+        ]
+      },
+      {
+        "word": "console",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈɑːnsoʊl",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          69,
+          158,
+          56,
+          61,
+          57,
+          135,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "an",
+        "source": "common_english_ipa",
+        "ipa": "æn",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "enterprise",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɛntɚpɹˌaɪz",
+        "kokoro_token_ids": [
+          0,
+          156,
+          86,
+          56,
+          62,
+          85,
+          58,
+          123,
+          157,
+          43,
+          102,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "fleet",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "flˈiːt",
+        "kokoro_token_ids": [
+          0,
+          48,
+          54,
+          156,
+          51,
+          158,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "bastion",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "bˈæstiən",
+        "kokoro_token_ids": [
+          0,
+          44,
+          156,
+          72,
+          61,
+          62,
+          51,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "built",
+        "source": "common_english_ipa",
+        "ipa": "bˈɪlt",
+        "kokoro_token_ids": [
+          0,
+          44,
+          156,
+          102,
+          54,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "in",
+        "source": "common_english_ipa",
+        "ipa": "ˈɪn",
+        "kokoro_token_ids": [
+          0,
+          156,
+          102,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "obsidian",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "əbsˈɪdiən",
+        "kokoro_token_ids": [
+          0,
+          83,
+          44,
+          61,
+          156,
+          102,
+          46,
+          51,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "dark",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "dˈɑːɹk",
+        "kokoro_token_ids": [
+          0,
+          46,
+          156,
+          69,
+          158,
+          123,
+          53,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "royal",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɹˈɔɪəl",
+        "kokoro_token_ids": [
+          0,
+          123,
+          156,
+          76,
+          102,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "violet",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "vˈaɪəlɪt",
+        "kokoro_token_ids": [
+          0,
+          64,
+          156,
+          43,
+          102,
+          83,
+          54,
+          102,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "operators",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɑːpɚɹˌeɪɾɚz",
+        "kokoro_token_ids": [
+          0,
+          156,
+          69,
+          158,
+          58,
+          85,
+          123,
+          157,
+          47,
+          102,
+          125,
+          85,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "launch",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "lˈɑːnʧ",
+        "kokoro_token_ids": [
+          0,
+          54,
+          156,
+          69,
+          158,
+          56,
+          133,
+          0
+        ]
+      },
+      {
+        "word": "directly",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "dᵻɹˈɛktli",
+        "kokoro_token_ids": [
+          0,
+          46,
+          177,
+          123,
+          156,
+          86,
+          53,
+          62,
+          54,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "into",
+        "source": "common_english_ipa",
+        "ipa": "ˌɪntʊ",
+        "kokoro_token_ids": [
+          0,
+          157,
+          102,
+          56,
+          62,
+          135,
+          0
+        ]
+      },
+      {
+        "word": "an",
+        "source": "common_english_ipa",
+        "ipa": "æn",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "ansi",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈænsi",
+        "kokoro_token_ids": [
+          0,
+          156,
+          72,
+          56,
+          61,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "interactive",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌɪntɚɹˈæktɪv",
+        "kokoro_token_ids": [
+          0,
+          157,
+          102,
+          56,
+          62,
+          85,
+          123,
+          156,
+          72,
+          53,
+          62,
+          102,
+          64,
+          0
+        ]
+      },
+      {
+        "word": "terminal",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tˈɜːmɪnəl",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          87,
+          158,
+          55,
+          102,
+          56,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "with",
+        "source": "common_english_ipa",
+        "ipa": "wɪð",
+        "kokoro_token_ids": [
+          0,
+          65,
+          102,
+          81,
+          0
+        ]
+      },
+      {
+        "word": "side-by-side",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "sˈaɪdbaɪsˈaɪd",
+        "kokoro_token_ids": [
+          0,
+          61,
+          156,
+          43,
+          102,
+          46,
+          44,
+          43,
+          102,
+          61,
+          156,
+          43,
+          102,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "split",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "splˈɪt",
+        "kokoro_token_ids": [
+          0,
+          61,
+          58,
+          54,
+          156,
+          102,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "panes",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pˈeɪnz",
+        "kokoro_token_ids": [
+          0,
+          58,
+          156,
+          47,
+          102,
+          56,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "tmux",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tˈiːmˈʌks",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          51,
+          158,
+          55,
+          156,
+          138,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "window",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "wˈɪndoʊ",
+        "kokoro_token_ids": [
+          0,
+          65,
+          156,
+          102,
+          56,
+          46,
+          57,
+          135,
+          0
+        ]
+      },
+      {
+        "word": "tabs",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tˈæbz",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          72,
+          44,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "live",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "lˈaɪv",
+        "kokoro_token_ids": [
+          0,
+          54,
+          156,
+          43,
+          102,
+          64,
+          0
+        ]
+      },
+      {
+        "word": "cordon",
+        "source": "south_african_lexicon",
+        "ipa": "ˈkɔːɹdən",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          76,
+          158,
+          123,
+          46,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "five-gate",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "fˈaɪvɡˈeɪt",
+        "kokoro_token_ids": [
+          0,
+          48,
+          156,
+          43,
+          102,
+          64,
+          92,
+          156,
+          47,
+          102,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "sandbox",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "sˈændbɑːks",
+        "kokoro_token_ids": [
+          0,
+          61,
+          156,
+          72,
+          56,
+          46,
+          44,
+          69,
+          158,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "diagnostics",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "dˌaɪəɡnˈɑːstɪks",
+        "kokoro_token_ids": [
+          0,
+          46,
+          157,
+          43,
+          102,
+          83,
+          92,
+          56,
+          156,
+          69,
+          158,
+          61,
+          62,
+          102,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "netbird",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "nˈɛtbɜːd",
+        "kokoro_token_ids": [
+          0,
+          56,
+          156,
+          86,
+          62,
+          44,
+          87,
+          158,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "mesh",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "mˈɛʃ",
+        "kokoro_token_ids": [
+          0,
+          55,
+          156,
+          86,
+          131,
+          0
+        ]
+      },
+      {
+        "word": "policy",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pˈɑːlɪsi",
+        "kokoro_token_ids": [
+          0,
+          58,
+          156,
+          69,
+          158,
+          54,
+          102,
+          61,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "enforcement",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɛnfˈɔːɹsmənt",
+        "kokoro_token_ids": [
+          0,
+          86,
+          56,
+          48,
+          156,
+          76,
+          158,
+          123,
+          61,
+          55,
+          83,
+          56,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "blocks",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "blˈɑːks",
+        "kokoro_token_ids": [
+          0,
+          44,
+          54,
+          156,
+          69,
+          158,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "untrusted",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ʌntɹˈʌstᵻd",
+        "kokoro_token_ids": [
+          0,
+          138,
+          56,
+          62,
+          123,
+          156,
+          138,
+          61,
+          62,
+          177,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "public",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pˈʌblɪk",
+        "kokoro_token_ids": [
+          0,
+          58,
+          156,
+          138,
+          44,
+          54,
+          102,
+          53,
+          0
+        ]
+      },
+      {
+        "word": "ip",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌaɪpˈiː",
+        "kokoro_token_ids": [
+          0,
+          157,
+          43,
+          102,
+          58,
+          156,
+          51,
+          158,
+          0
+        ]
+      },
+      {
+        "word": "attempts",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɐtˈɛmpts",
+        "kokoro_token_ids": [
+          0,
+          70,
+          62,
+          156,
+          86,
+          55,
+          58,
+          62,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "immediately",
+        "source": "common_english_ipa",
+        "ipa": "ɪmˈiːdɪətli",
+        "kokoro_token_ids": [
+          0,
+          102,
+          55,
+          156,
+          51,
+          158,
+          46,
+          102,
+          83,
+          62,
+          54,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "with",
+        "source": "common_english_ipa",
+        "ipa": "wɪð",
+        "kokoro_token_ids": [
+          0,
+          65,
+          102,
+          81,
+          0
+        ]
+      },
+      {
+        "word": "actionable",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈækʃənəbəl",
+        "kokoro_token_ids": [
+          0,
+          156,
+          72,
+          53,
+          131,
+          83,
+          56,
+          83,
+          44,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "error",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɛɹɚ",
+        "kokoro_token_ids": [
+          0,
+          156,
+          86,
+          123,
+          85,
+          0
+        ]
+      },
+      {
+        "word": "banners",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "bˈænɚz",
+        "kokoro_token_ids": [
+          0,
+          44,
+          156,
+          72,
+          56,
+          85,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "in",
+        "source": "common_english_ipa",
+        "ipa": "ˈɪn",
+        "kokoro_token_ids": [
+          0,
+          156,
+          102,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "host",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "hˈoʊst",
+        "kokoro_token_ids": [
+          0,
+          50,
+          156,
+          57,
+          135,
+          61,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "inventory",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɪnvəntˌɔːɹi",
+        "kokoro_token_ids": [
+          0,
+          156,
+          102,
+          56,
+          64,
+          83,
+          56,
+          62,
+          157,
+          76,
+          158,
+          123,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "teams",
+        "source": "inflected_lexicon_stem",
+        "ipa": "tˈiːmz",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          51,
+          158,
+          55,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "filter",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "fˈɪltɚ",
+        "kokoro_token_ids": [
+          0,
+          48,
+          156,
+          102,
+          54,
+          62,
+          85,
+          0
+        ]
+      },
+      {
+        "word": "production",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pɹədˈʌkʃən",
+        "kokoro_token_ids": [
+          0,
+          58,
+          123,
+          83,
+          46,
+          156,
+          138,
+          53,
+          131,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "south",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "sˈaʊθ",
+        "kokoro_token_ids": [
+          0,
+          61,
+          156,
+          43,
+          135,
+          119,
+          0
+        ]
+      },
+      {
+        "word": "africa",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈæfɹɪkə",
+        "kokoro_token_ids": [
+          0,
+          156,
+          72,
+          48,
+          123,
+          102,
+          53,
+          83,
+          0
+        ]
+      },
+      {
+        "word": "staging",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "stˈeɪʤɪŋ",
+        "kokoro_token_ids": [
+          0,
+          61,
+          62,
+          156,
+          47,
+          102,
+          82,
+          102,
+          112,
+          0
+        ]
+      },
+      {
+        "word": "europe",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "jˈʊɹɹəp",
+        "kokoro_token_ids": [
+          0,
+          52,
+          156,
+          135,
+          123,
+          123,
+          83,
+          58,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "edge",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɛʤ",
+        "kokoro_token_ids": [
+          0,
+          156,
+          86,
+          82,
+          0
+        ]
+      },
+      {
+        "word": "cape",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈeɪp",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          47,
+          102,
+          58,
+          0
+        ]
+      },
+      {
+        "word": "town",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tˈaʊn",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          43,
+          135,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "profiles",
+        "source": "inflected_lexicon_stem",
+        "ipa": "pɹˈoʊfaɪlz",
+        "kokoro_token_ids": [
+          0,
+          58,
+          123,
+          156,
+          57,
+          135,
+          48,
+          43,
+          102,
+          54,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "with",
+        "source": "common_english_ipa",
+        "ipa": "wɪð",
+        "kokoro_token_ids": [
+          0,
+          65,
+          102,
+          81,
+          0
+        ]
+      },
+      {
+        "word": "bastion",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "bˈæstiən",
+        "kokoro_token_ids": [
+          0,
+          44,
+          156,
+          72,
+          61,
+          62,
+          51,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "jump",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ʤˈʌmp",
+        "kokoro_token_ids": [
+          0,
+          82,
+          156,
+          138,
+          55,
+          58,
+          0
+        ]
+      },
+      {
+        "word": "chains",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ʧˈeɪnz",
+        "kokoro_token_ids": [
+          0,
+          133,
+          156,
+          47,
+          102,
+          56,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "tabular",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tˈæbjʊlɚ",
+        "kokoro_token_ids": [
+          0,
+          62,
+          156,
+          72,
+          44,
+          52,
+          135,
+          54,
+          85,
+          0
+        ]
+      },
+      {
+        "word": "latency",
+        "source": "common_english_ipa",
+        "ipa": "lˈeɪtənsi",
+        "kokoro_token_ids": [
+          0,
+          54,
+          156,
+          47,
+          102,
+          62,
+          83,
+          56,
+          61,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "metrics",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "mˈɛtɹɪks",
+        "kokoro_token_ids": [
+          0,
+          55,
+          156,
+          86,
+          62,
+          123,
+          102,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "the",
+        "source": "common_english_ipa",
+        "ipa": "ðə",
+        "kokoro_token_ids": [
+          0,
+          81,
+          83,
+          0
+        ]
+      },
+      {
+        "word": "session",
+        "source": "common_english_ipa",
+        "ipa": "sˈɛʃən",
+        "kokoro_token_ids": [
+          0,
+          61,
+          156,
+          86,
+          131,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "key",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈiː",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          51,
+          158,
+          0
+        ]
+      },
+      {
+        "word": "vault",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "vˈɔlt",
+        "kokoro_token_ids": [
+          0,
+          64,
+          156,
+          76,
+          54,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "tracks",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tɹˈæks",
+        "kokoro_token_ids": [
+          0,
+          62,
+          123,
+          156,
+          72,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "hardware-backed",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "hˈɑːɹdwɛɹbˈækt",
+        "kokoro_token_ids": [
+          0,
+          50,
+          156,
+          69,
+          158,
+          123,
+          46,
+          65,
+          86,
+          123,
+          44,
+          156,
+          72,
+          53,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "yubikey",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "jˈuːbaɪki",
+        "kokoro_token_ids": [
+          0,
+          52,
+          156,
+          63,
+          158,
+          44,
+          43,
+          102,
+          53,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "ed25519",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɛd twˈɛnti fˈaɪv θˈaʊzənd fˈaɪvhˈʌndɹɪd nˈaɪntiːn",
+        "kokoro_token_ids": [
+          0,
+          156,
+          86,
+          46,
+          16,
+          62,
+          65,
+          156,
+          86,
+          56,
+          62,
+          51,
+          16,
+          48,
+          156,
+          43,
+          102,
+          64,
+          16,
+          119,
+          156,
+          43,
+          135,
+          68,
+          83,
+          56,
+          46,
+          16,
+          48,
+          156,
+          43,
+          102,
+          64,
+          50,
+          156,
+          138,
+          56,
+          46,
+          123,
+          102,
+          46,
+          16,
+          56,
+          156,
+          43,
+          102,
+          56,
+          62,
+          51,
+          158,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "keys",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈiːz",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          51,
+          158,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "renews",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɹᵻnˈuːz",
+        "kokoro_token_ids": [
+          0,
+          123,
+          177,
+          56,
+          156,
+          63,
+          158,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "short-lived",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ʃˈɔːɹtlˈɪvd",
+        "kokoro_token_ids": [
+          0,
+          131,
+          156,
+          76,
+          158,
+          123,
+          62,
+          54,
+          156,
+          102,
+          64,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "bastion",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "bˈæstiən",
+        "kokoro_token_ids": [
+          0,
+          44,
+          156,
+          72,
+          61,
+          62,
+          51,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "ca",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈɑː",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          69,
+          158,
+          0
+        ]
+      },
+      {
+        "word": "certificates",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "sɚtˈɪfɪkəts",
+        "kokoro_token_ids": [
+          0,
+          61,
+          85,
+          62,
+          156,
+          102,
+          48,
+          102,
+          53,
+          83,
+          62,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "records",
+        "source": "inflected_lexicon_stem",
+        "ipa": "ɹˈɛkɚdz",
+        "kokoro_token_ids": [
+          0,
+          123,
+          156,
+          86,
+          53,
+          85,
+          46,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "an",
+        "source": "common_english_ipa",
+        "ipa": "æn",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "immutable",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɪmjˈuːɾəbəl",
+        "kokoro_token_ids": [
+          0,
+          102,
+          55,
+          52,
+          156,
+          63,
+          158,
+          125,
+          83,
+          44,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "audit",
+        "source": "common_english_ipa",
+        "ipa": "ˈɔːdɪt",
+        "kokoro_token_ids": [
+          0,
+          156,
+          76,
+          158,
+          46,
+          102,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "trail",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tɹˈeɪl",
+        "kokoro_token_ids": [
+          0,
+          62,
+          123,
+          156,
+          47,
+          102,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "pre-approved",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pɹˈiːɐpɹˈuːvd",
+        "kokoro_token_ids": [
+          0,
+          58,
+          123,
+          156,
+          51,
+          158,
+          70,
+          58,
+          123,
+          156,
+          63,
+          158,
+          64,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "runbooks",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɹˈʌnbʊks",
+        "kokoro_token_ids": [
+          0,
+          123,
+          156,
+          138,
+          56,
+          44,
+          135,
+          53,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "execute",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɛksᵻkjˌuːt",
+        "kokoro_token_ids": [
+          0,
+          156,
+          86,
+          53,
+          61,
+          177,
+          53,
+          52,
+          157,
+          63,
+          158,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "audited",
+        "source": "inflected_lexicon_stem",
+        "ipa": "ˈɔːdɪɾᵻd",
+        "kokoro_token_ids": [
+          0,
+          156,
+          76,
+          158,
+          46,
+          102,
+          125,
+          177,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "operational",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌɑːpɚɹˈeɪʃənəl",
+        "kokoro_token_ids": [
+          0,
+          157,
+          69,
+          158,
+          58,
+          85,
+          123,
+          156,
+          47,
+          102,
+          131,
+          83,
+          56,
+          83,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "commands",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kəmˈændz",
+        "kokoro_token_ids": [
+          0,
+          53,
+          83,
+          55,
+          156,
+          72,
+          56,
+          46,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "in",
+        "source": "common_english_ipa",
+        "ipa": "ˈɪn",
+        "kokoro_token_ids": [
+          0,
+          156,
+          102,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "one",
+        "source": "common_english_ipa",
+        "ipa": "wˌʌn",
+        "kokoro_token_ids": [
+          0,
+          65,
+          157,
+          138,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "click",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "klˈɪk",
+        "kokoro_token_ids": [
+          0,
+          53,
+          54,
+          156,
+          102,
+          53,
+          0
+        ]
+      },
+      {
+        "word": "while",
+        "source": "common_english_ipa",
+        "ipa": "wˈaɪl",
+        "kokoro_token_ids": [
+          0,
+          65,
+          156,
+          43,
+          102,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "the",
+        "source": "common_english_ipa",
+        "ipa": "ðə",
+        "kokoro_token_ids": [
+          0,
+          81,
+          83,
+          0
+        ]
+      },
+      {
+        "word": "encrypted",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɛŋkɹˈɪptᵻd",
+        "kokoro_token_ids": [
+          0,
+          86,
+          112,
+          53,
+          123,
+          156,
+          102,
+          58,
+          62,
+          177,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "sftp",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌɛsˌɛftˌiːpˈiː",
+        "kokoro_token_ids": [
+          0,
+          157,
+          86,
+          61,
+          157,
+          86,
+          48,
+          62,
+          157,
+          51,
+          158,
+          58,
+          156,
+          51,
+          158,
+          0
+        ]
+      },
+      {
+        "word": "browser",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "bɹˈaʊzɚ",
+        "kokoro_token_ids": [
+          0,
+          44,
+          123,
+          156,
+          43,
+          135,
+          68,
+          85,
+          0
+        ]
+      },
+      {
+        "word": "previews",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pɹˈiːvjuːz",
+        "kokoro_token_ids": [
+          0,
+          58,
+          123,
+          156,
+          51,
+          158,
+          64,
+          52,
+          63,
+          158,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "remote",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɹᵻmˈoʊt",
+        "kokoro_token_ids": [
+          0,
+          123,
+          177,
+          55,
+          156,
+          57,
+          135,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "policies",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "pˈɑːlɪsiz",
+        "kokoro_token_ids": [
+          0,
+          58,
+          156,
+          69,
+          158,
+          54,
+          102,
+          61,
+          51,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "configs",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kənfˈɪɡz",
+        "kokoro_token_ids": [
+          0,
+          53,
+          83,
+          56,
+          48,
+          156,
+          102,
+          92,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "finally",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "fˈaɪnəli",
+        "kokoro_token_ids": [
+          0,
+          48,
+          156,
+          43,
+          102,
+          56,
+          83,
+          54,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "console",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈɑːnsoʊl",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          69,
+          158,
+          56,
+          61,
+          57,
+          135,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "settings",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "sˈɛɾɪŋz",
+        "kokoro_token_ids": [
+          0,
+          61,
+          156,
+          86,
+          125,
+          102,
+          112,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "support",
+        "source": "common_english_ipa",
+        "ipa": "səpˈɔːɹt",
+        "kokoro_token_ids": [
+          0,
+          61,
+          83,
+          58,
+          156,
+          76,
+          158,
+          123,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "instant",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈɪnstənt",
+        "kokoro_token_ids": [
+          0,
+          156,
+          102,
+          56,
+          61,
+          62,
+          83,
+          56,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "transitions",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "tɹænsˈɪʃənz",
+        "kokoro_token_ids": [
+          0,
+          62,
+          123,
+          72,
+          56,
+          61,
+          156,
+          102,
+          131,
+          83,
+          56,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "across",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "əkɹˈɑːs",
+        "kokoro_token_ids": [
+          0,
+          83,
+          53,
+          123,
+          156,
+          69,
+          158,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "obsidian",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "əbsˈɪdiən",
+        "kokoro_token_ids": [
+          0,
+          83,
+          44,
+          61,
+          156,
+          102,
+          46,
+          51,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "word": "dark",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "dˈɑːɹk",
+        "kokoro_token_ids": [
+          0,
+          46,
+          156,
+          69,
+          158,
+          123,
+          53,
+          0
+        ]
+      },
+      {
+        "word": "daylight",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "dˈeɪlaɪt",
+        "kokoro_token_ids": [
+          0,
+          46,
+          156,
+          47,
+          102,
+          54,
+          43,
+          102,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "ivory",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˈaɪvɚɹi",
+        "kokoro_token_ids": [
+          0,
+          156,
+          43,
+          102,
+          64,
+          85,
+          123,
+          51,
+          0
+        ]
+      },
+      {
+        "word": "and",
+        "source": "common_english_ipa",
+        "ipa": "ænd",
+        "kokoro_token_ids": [
+          0,
+          72,
+          56,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "high",
+        "source": "common_english_ipa",
+        "ipa": "hˈaɪ",
+        "kokoro_token_ids": [
+          0,
+          50,
+          156,
+          43,
+          102,
+          0
+        ]
+      },
+      {
+        "word": "contrast",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈɑːntɹæst",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          69,
+          158,
+          56,
+          62,
+          123,
+          72,
+          61,
+          62,
+          0
+        ]
+      },
+      {
+        "word": "aaa",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ˌeɪˌeɪˈeɪ",
+        "kokoro_token_ids": [
+          0,
+          157,
+          47,
+          102,
+          157,
+          47,
+          102,
+          156,
+          47,
+          102,
+          0
+        ]
+      },
+      {
+        "word": "themes",
+        "source": "inflected_lexicon_stem",
+        "ipa": "θˈiːmz",
+        "kokoro_token_ids": [
+          0,
+          119,
+          156,
+          51,
+          158,
+          55,
+          68,
+          0
+        ]
+      },
+      {
+        "word": "alongside",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɐlˈɔŋsaɪd",
+        "kokoro_token_ids": [
+          0,
+          70,
+          54,
+          156,
+          76,
+          112,
+          61,
+          43,
+          102,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "a",
+        "source": "common_english_ipa",
+        "ipa": "ˈeɪ",
+        "kokoro_token_ids": [
+          0,
+          156,
+          47,
+          102,
+          0
+        ]
+      },
+      {
+        "word": "full",
+        "source": "common_english_ipa",
+        "ipa": "fˈʊl",
+        "kokoro_token_ids": [
+          0,
+          48,
+          156,
+          135,
+          54,
+          0
+        ]
+      },
+      {
+        "word": "keyboard",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "kˈiːbɔːɹd",
+        "kokoro_token_ids": [
+          0,
+          53,
+          156,
+          51,
+          158,
+          44,
+          76,
+          158,
+          123,
+          46,
+          0
+        ]
+      },
+      {
+        "word": "shortcuts",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ʃˈɔːɹtkʌts",
+        "kokoro_token_ids": [
+          0,
+          131,
+          156,
+          76,
+          158,
+          123,
+          62,
+          53,
+          138,
+          62,
+          61,
+          0
+        ]
+      },
+      {
+        "word": "reference",
+        "source": "rule_based_g2p_scanner",
+        "ipa": "ɹˈɛfɹəns",
+        "kokoro_token_ids": [
+          0,
+          123,
+          156,
+          86,
+          48,
+          123,
+          83,
+          56,
+          61,
+          0
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "status": "NEEDS_USER_DECISION",
+    "passed_all_gates": false,
+    "min_adherence_target": 85.0,
+    "auto_retry_performed": false,
+    "wav_output_path": "/home/v/Projects/L1_core_platform/pc_mobile_ssh_console/docs/ga-evidence/walkthrough_narration.wav",
+    "synthesis": {
+      "status": "success",
+      "sample_rate_hz": 24000,
+      "duration_sec": 73.971,
+      "engine_resolved": "kokoro_onnx",
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 0,
+          "end_ms": 8127,
+          "duration_ms": 8127,
+          "clean_text": "Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet."
+        },
+        {
+          "turn_index": 1,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 8547,
+          "end_ms": 19552,
+          "duration_ms": 11005,
+          "clean_text": "Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics."
+        },
+        {
+          "turn_index": 2,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 19972,
+          "end_ms": 27336,
+          "duration_ms": 7364,
+          "clean_text": "NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners."
+        },
+        {
+          "turn_index": 3,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 27756,
+          "end_ms": 38542,
+          "duration_ms": 10786,
+          "clean_text": "In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics."
+        },
+        {
+          "turn_index": 4,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 38962,
+          "end_ms": 51557,
+          "duration_ms": 12595,
+          "clean_text": "The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail."
+        },
+        {
+          "turn_index": 5,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 51977,
+          "end_ms": 61668,
+          "duration_ms": 9691,
+          "clean_text": "Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs."
+        },
+        {
+          "turn_index": 6,
+          "speaker": "NARRATOR",
+          "voice_id": "af_heart",
+          "emotion": "neutral",
+          "cadence": "natural",
+          "speaking_rate": 1.0,
+          "pitch_semitones": 0.0,
+          "cue_start_ms": null,
+          "wrylies": [],
+          "breath_cues": [],
+          "pause_cues_ms": [],
+          "tool_cues": [],
+          "start_ms": 62088,
+          "end_ms": 73972,
+          "duration_ms": 11884,
+          "clean_text": "Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference."
+        }
+      ]
+    },
+    "subtitles": {
+      "cue_count": 18,
+      "srt_output_path": "/home/v/Projects/L1_core_platform/pc_mobile_ssh_console/docs/ga-evidence/walkthrough_narrated.srt",
+      "vtt_output_path": "/home/v/Projects/L1_core_platform/pc_mobile_ssh_console/docs/ga-evidence/walkthrough_narrated.vtt",
+      "broadcast_validation": {
+        "passed": true,
+        "max_observed_cps": 16.97,
+        "mean_observed_cps": 12.09,
+        "violation_count": 0
+      }
+    },
+    "stt": {
+      "status": "success",
+      "transcript": "Welcome to the Picentric Mobile SSH console, an enterprise fleet bastion built in obsidian dark and royal violet. Operators launch directly into an antsy interactive terminal with side-by-side split panes, T-Mux window tabs, and live cordon five-gate sandbox diagnostics. Net bird mesh policy enforcement blocks untrusted public IP, attempts immediately with actionable error banners. In host inventory, teams filter production South Africa, staging Europe, and edge Cape Town profiles with bastion jump chains and tabular latency metrics. The session and key vault tracks hardware-backed Ubi KeyEd, 25,519 keys, renews short-lived bastion CA certificates, and records in a mutable audit trail. Pre-approved runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs. Finally, console settings support instant transitions across obsidian dark, daylight ivory, and high-contrast AAA themes alongside a full keyboard shortcuts reference.",
+      "stt_engine_resolved": "faster_whisper_small",
+      "segments": [
+        {
+          "text": "Welcome to the Picentric Mobile SSH console, an enterprise fleet bastion built in obsidian",
+          "start_ms": 0,
+          "end_ms": 6340,
+          "confidence": 0.889
+        },
+        {
+          "text": "dark and royal violet.",
+          "start_ms": 6340,
+          "end_ms": 7960,
+          "confidence": 0.869
+        },
+        {
+          "text": "Operators launch directly into an antsy interactive terminal with side-by-side split panes, T-Mux",
+          "start_ms": 8540,
+          "end_ms": 15240,
+          "confidence": 0.893
+        },
+        {
+          "text": "window tabs, and live cordon five-gate sandbox diagnostics.",
+          "start_ms": 15240,
+          "end_ms": 19480,
+          "confidence": 0.849
+        },
+        {
+          "text": "Net bird mesh policy enforcement blocks untrusted public IP, attempts immediately with actionable",
+          "start_ms": 19960,
+          "end_ms": 26320,
+          "confidence": 0.912
+        },
+        {
+          "text": "error banners.",
+          "start_ms": 26320,
+          "end_ms": 27060,
+          "confidence": 0.98
+        },
+        {
+          "text": "In host inventory, teams filter production South Africa, staging Europe, and edge Cape",
+          "start_ms": 27860,
+          "end_ms": 33780,
+          "confidence": 0.827
+        },
+        {
+          "text": "Town profiles with bastion jump chains and tabular latency metrics.",
+          "start_ms": 33780,
+          "end_ms": 38280,
+          "confidence": 0.926
+        },
+        {
+          "text": "The session and key vault tracks hardware-backed Ubi KeyEd, 25,519 keys, renews short-lived",
+          "start_ms": 38920,
+          "end_ms": 47300,
+          "confidence": 0.869
+        },
+        {
+          "text": "bastion CA certificates, and records in a mutable audit trail.",
+          "start_ms": 47300,
+          "end_ms": 51440,
+          "confidence": 0.953
+        },
+        {
+          "text": "Pre-approved runbooks execute audited operational commands in one click, while the encrypted",
+          "start_ms": 52000,
+          "end_ms": 57580,
+          "confidence": 0.956
+        },
+        {
+          "text": "SFTP browser previews remote policies and configs.",
+          "start_ms": 57580,
+          "end_ms": 61640,
+          "confidence": 0.983
+        },
+        {
+          "text": "Finally, console settings support instant transitions across obsidian dark, daylight",
+          "start_ms": 62100,
+          "end_ms": 67620,
+          "confidence": 0.958
+        },
+        {
+          "text": "ivory, and high-contrast AAA themes alongside a full keyboard shortcuts reference.",
+          "start_ms": 67620,
+          "end_ms": 73660,
+          "confidence": 0.901
+        }
+      ]
+    },
+    "score": {
+      "adherence_score": 73.91,
+      "wer": 0.2609,
+      "cer": 0.048,
+      "total_reference_words": 138,
+      "correct_words": 105,
+      "substitutions": 32,
+      "deletions": 1,
+      "insertions": 3,
+      "wrylies_detected": [],
+      "statutory_compliance_passed": true,
+      "statutory_findings": {},
+      "alignment_diff": [
+        {
+          "type": "equal",
+          "expected": [
+            "Welcome",
+            "to",
+            "the"
+          ],
+          "actual": [
+            "Welcome",
+            "to",
+            "the"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "PyCentric"
+          ],
+          "actual": [
+            "Picentric"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "Mobile",
+            "SSH"
+          ],
+          "actual": [
+            "Mobile",
+            "SSH"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Console,"
+          ],
+          "actual": [
+            "console,"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "an",
+            "enterprise",
+            "fleet",
+            "bastion",
+            "built",
+            "in"
+          ],
+          "actual": [
+            "an",
+            "enterprise",
+            "fleet",
+            "bastion",
+            "built",
+            "in"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Obsidian",
+            "Dark"
+          ],
+          "actual": [
+            "obsidian",
+            "dark"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "and"
+          ],
+          "actual": [
+            "and"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Royal",
+            "Violet."
+          ],
+          "actual": [
+            "royal",
+            "violet."
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "Operators",
+            "launch",
+            "directly",
+            "into",
+            "an"
+          ],
+          "actual": [
+            "Operators",
+            "launch",
+            "directly",
+            "into",
+            "an"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "ANSI"
+          ],
+          "actual": [
+            "antsy"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "interactive",
+            "terminal",
+            "with",
+            "side-by-side",
+            "split",
+            "panes,"
+          ],
+          "actual": [
+            "interactive",
+            "terminal",
+            "with",
+            "side-by-side",
+            "split",
+            "panes,"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "tmux"
+          ],
+          "actual": [
+            "T-Mux"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "window",
+            "tabs,",
+            "and",
+            "live"
+          ],
+          "actual": [
+            "window",
+            "tabs,",
+            "and",
+            "live"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Cordon"
+          ],
+          "actual": [
+            "cordon"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "five-gate",
+            "sandbox",
+            "diagnostics."
+          ],
+          "actual": [
+            "five-gate",
+            "sandbox",
+            "diagnostics."
+          ]
+        },
+        {
+          "type": "insert",
+          "expected": [],
+          "actual": [
+            "Net"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "NetBird"
+          ],
+          "actual": [
+            "bird"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "mesh",
+            "policy",
+            "enforcement",
+            "blocks",
+            "untrusted",
+            "public"
+          ],
+          "actual": [
+            "mesh",
+            "policy",
+            "enforcement",
+            "blocks",
+            "untrusted",
+            "public"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "IP"
+          ],
+          "actual": [
+            "IP,"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "attempts",
+            "immediately",
+            "with",
+            "actionable",
+            "error",
+            "banners.",
+            "In"
+          ],
+          "actual": [
+            "attempts",
+            "immediately",
+            "with",
+            "actionable",
+            "error",
+            "banners.",
+            "In"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Host",
+            "Inventory,"
+          ],
+          "actual": [
+            "host",
+            "inventory,"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "teams",
+            "filter"
+          ],
+          "actual": [
+            "teams",
+            "filter"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Production"
+          ],
+          "actual": [
+            "production"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "South",
+            "Africa,"
+          ],
+          "actual": [
+            "South",
+            "Africa,"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Staging"
+          ],
+          "actual": [
+            "staging"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "Europe,",
+            "and"
+          ],
+          "actual": [
+            "Europe,",
+            "and"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Edge"
+          ],
+          "actual": [
+            "edge"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "Cape",
+            "Town",
+            "profiles",
+            "with",
+            "bastion",
+            "jump",
+            "chains",
+            "and",
+            "tabular",
+            "latency",
+            "metrics.",
+            "The"
+          ],
+          "actual": [
+            "Cape",
+            "Town",
+            "profiles",
+            "with",
+            "bastion",
+            "jump",
+            "chains",
+            "and",
+            "tabular",
+            "latency",
+            "metrics.",
+            "The"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Session"
+          ],
+          "actual": [
+            "session"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "and"
+          ],
+          "actual": [
+            "and"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Key",
+            "Vault"
+          ],
+          "actual": [
+            "key",
+            "vault"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "tracks",
+            "hardware-backed"
+          ],
+          "actual": [
+            "tracks",
+            "hardware-backed"
+          ]
+        },
+        {
+          "type": "insert",
+          "expected": [],
+          "actual": [
+            "Ubi"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "YubiKey",
+            "Ed25519"
+          ],
+          "actual": [
+            "KeyEd,",
+            "25,519"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "keys,",
+            "renews",
+            "short-lived"
+          ],
+          "actual": [
+            "keys,",
+            "renews",
+            "short-lived"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Bastion"
+          ],
+          "actual": [
+            "bastion"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "CA",
+            "certificates,",
+            "and",
+            "records"
+          ],
+          "actual": [
+            "CA",
+            "certificates,",
+            "and",
+            "records"
+          ]
+        },
+        {
+          "type": "insert",
+          "expected": [],
+          "actual": [
+            "in"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "an",
+            "immutable"
+          ],
+          "actual": [
+            "a",
+            "mutable"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "audit",
+            "trail.",
+            "Pre-approved"
+          ],
+          "actual": [
+            "audit",
+            "trail.",
+            "Pre-approved"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Runbooks"
+          ],
+          "actual": [
+            "runbooks"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "execute",
+            "audited",
+            "operational",
+            "commands",
+            "in",
+            "one",
+            "click,",
+            "while",
+            "the",
+            "encrypted",
+            "SFTP",
+            "browser",
+            "previews",
+            "remote",
+            "policies",
+            "and",
+            "configs.",
+            "Finally,"
+          ],
+          "actual": [
+            "execute",
+            "audited",
+            "operational",
+            "commands",
+            "in",
+            "one",
+            "click,",
+            "while",
+            "the",
+            "encrypted",
+            "SFTP",
+            "browser",
+            "previews",
+            "remote",
+            "policies",
+            "and",
+            "configs.",
+            "Finally,"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Console",
+            "Settings"
+          ],
+          "actual": [
+            "console",
+            "settings"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "support",
+            "instant",
+            "transitions",
+            "across"
+          ],
+          "actual": [
+            "support",
+            "instant",
+            "transitions",
+            "across"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "Obsidian",
+            "Dark,",
+            "Daylight",
+            "Ivory,"
+          ],
+          "actual": [
+            "obsidian",
+            "dark,",
+            "daylight",
+            "ivory,"
+          ]
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "and"
+          ],
+          "actual": [
+            "and"
+          ]
+        },
+        {
+          "type": "substitute",
+          "expected": [
+            "High"
+          ],
+          "actual": [
+            "high-contrast"
+          ]
+        },
+        {
+          "type": "delete",
+          "expected": [
+            "Contrast"
+          ],
+          "actual": []
+        },
+        {
+          "type": "equal",
+          "expected": [
+            "AAA",
+            "themes",
+            "alongside",
+            "a",
+            "full",
+            "keyboard",
+            "shortcuts",
+            "reference."
+          ],
+          "actual": [
+            "AAA",
+            "themes",
+            "alongside",
+            "a",
+            "full",
+            "keyboard",
+            "shortcuts",
+            "reference."
+          ]
+        }
+      ],
+      "normalized_reference": "Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet. Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics. NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners. In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics. The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail. Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs. Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference.",
+      "normalized_hypothesis": "Welcome to the Picentric Mobile SSH console, an enterprise fleet bastion built in obsidian dark and royal violet. Operators launch directly into an antsy interactive terminal with side-by-side split panes, T-Mux window tabs, and live cordon five-gate sandbox diagnostics. Net bird mesh policy enforcement blocks untrusted public IP, attempts immediately with actionable error banners. In host inventory, teams filter production South Africa, staging Europe, and edge Cape Town profiles with bastion jump chains and tabular latency metrics. The session and key vault tracks hardware-backed Ubi KeyEd, 25,519 keys, renews short-lived bastion CA certificates, and records in a mutable audit trail. Pre-approved runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs. Finally, console settings support instant transitions across obsidian dark, daylight ivory, and high-contrast AAA themes alongside a full keyboard shortcuts reference."
+    },
+    "audio_quality_audit": {
+      "duration_sec": 73.971,
+      "sample_rate_hz": 24000,
+      "num_samples": 1775309,
+      "clipping_ratio": 0.0,
+      "clipped_samples": 0,
+      "dropout_count": 3,
+      "dropout_duration_sec": 1.5,
+      "rms_jump_count": 140,
+      "integrated_lufs": -21.8,
+      "dc_offset": -0.00013,
+      "quality_score": 40.0,
+      "is_acceptable": false,
+      "issues": [
+        "Unwanted silence dropouts detected: 3 instances totaling 1.50s below -50.0 dBFS.",
+        "Sudden gain fluctuations detected: 140 abrupt RMS jumps (> 18 dB).",
+        "Sub-10ms transient clicks or chunk-boundary discontinuities detected: 99 instances."
+      ],
+      "transient_click_count": 99,
+      "plosive_pop_count": 0,
+      "presence_ratio_db": -9.48,
+      "sibilance_centroid_hz": 5284.2
+    },
+    "custom_dictionary_applied": {},
+    "recommended_dictionary_entries": {
+      "pycentric": "paɪˈsɛntɹɪk",
+      "console": "kˈɑːnsoʊl",
+      "obsidian": "əbsˈɪdiən",
+      "dark": "dˈɑːɹk",
+      "royal": "ɹˈɔɪəl",
+      "violet": "vˈaɪəlɪt",
+      "ansi": "ˈænsi",
+      "tmux": "tˈiːmˈʌks",
+      "cordon": "ˈkɔːɹdən",
+      "netbird": "nˈɛtbɜːd",
+      "ip": "ˌaɪpˈiː",
+      "host": "hˈoʊst",
+      "inventory": "ˈɪnvəntˌɔːɹi",
+      "production": "pɹədˈʌkʃən",
+      "staging": "stˈeɪʤɪŋ",
+      "edge": "ˈɛʤ",
+      "session": "sˈɛʃən",
+      "key": "kˈiː",
+      "vault": "vˈɔlt",
+      "yubikey": "jˈuːbaɪki",
+      "ed25519": "ˈɛd twˈɛnti fˈaɪv θˈaʊzənd fˈaɪvhˈʌndɹɪd nˈaɪntiːn",
+      "bastion": "bˈæstiən",
+      "an": "æn",
+      "immutable": "ɪmjˈuːɾəbəl",
+      "runbooks": "ɹˈʌnbʊks",
+      "settings": "sˈɛɾɪŋz",
+      "daylight": "dˈeɪlaɪt",
+      "ivory": "ˈaɪvɚɹi",
+      "high": "hˈaɪ",
+      "contrast": "kˈɑːntɹæst"
+    },
+    "user_decision_prompt": "Script adherence (73.91%) is below 85.0% or statutory compliance failed (True). Apply `recommended_dictionary_entries` via `--entry`, switch `--cadence deliberate`, or re-run with `--auto-retry`."
+  },
+  "preset_export": {
+    "id": "custom_studio_pipeline",
+    "title": "CIP Voice Studio Pipeline Script",
+    "domain": "Custom Conversational Flow",
+    "language": "en-US",
+    "script": "NARRATOR: Welcome to the PyCentric Mobile SSH Console, an enterprise fleet bastion built in Obsidian Dark and Royal Violet.\nNARRATOR: Operators launch directly into an ANSI interactive terminal with side-by-side split panes, tmux window tabs, and live Cordon five-gate sandbox diagnostics.\nNARRATOR: NetBird mesh policy enforcement blocks untrusted public IP attempts immediately with actionable error banners.\nNARRATOR: In Host Inventory, teams filter Production South Africa, Staging Europe, and Edge Cape Town profiles with bastion jump chains and tabular latency metrics.\nNARRATOR: The Session and Key Vault tracks hardware-backed YubiKey Ed25519 keys, renews short-lived Bastion CA certificates, and records an immutable audit trail.\nNARRATOR: Pre-approved Runbooks execute audited operational commands in one click, while the encrypted SFTP browser previews remote policies and configs.\nNARRATOR: Finally, Console Settings support instant transitions across Obsidian Dark, Daylight Ivory, and High Contrast AAA themes alongside a full keyboard shortcuts reference.\n",
+    "mandatory_keywords": [
+      "popia",
+      "recorded",
+      "quality",
+      "compliance"
+    ],
+    "expected_wrylies": []
+  }
+}

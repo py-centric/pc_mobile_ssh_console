@@ -1,0 +1,26 @@
+# GA E2E Verification Suite for pc_mobile_ssh_console
+
+## Step 1: Root HTML Shell
+GET http://127.0.0.1:4173/
+---
+Assert status is 200
+
+## Step 2: Enterprise Web Manifest
+GET http://127.0.0.1:4173/manifest.json
+---
+Assert status is 200
+
+## Step 3: Flutter Web Bootstrap Script
+GET http://127.0.0.1:4173/flutter_bootstrap.js
+---
+Assert status is 200
+
+## Step 4: Production Compiled Dart JS Bundle
+GET http://127.0.0.1:4173/main.dart.js
+---
+Assert status is 200
+
+## Step 5: Brand Favicon Asset
+GET http://127.0.0.1:4173/favicon.png
+---
+Assert status is 200

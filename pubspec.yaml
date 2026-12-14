@@ -12,3 +12,14 @@ dev_dependencies:
     sdk: flutter
 flutter:
   uses-material-design: true
+  fonts:
+    - family: PycSans
+      fonts:
+        - asset: assets/fonts/AdwaitaSans-Regular.ttf
+        - asset: assets/fonts/OpenSans-Bold.ttf
+          weight: 700
+    - family: monospace
+      fonts:
+        - asset: assets/fonts/AdwaitaMono-Regular.ttf
+        - asset: assets/fonts/AdwaitaMono-Bold.ttf
+          weight: 700
