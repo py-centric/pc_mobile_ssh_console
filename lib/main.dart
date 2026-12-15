@@ -42,6 +42,7 @@ class PycMobileSshApp extends StatefulWidget {
 
 class _PycMobileSshAppState extends State<PycMobileSshApp> {
   PycThemeMode _theme = PycThemeMode.dark;
+  bool _calmMode = false;
   ConsoleSection _section = ConsoleSection.terminal;
   FleetEnvironment _environment = FleetEnvironment.all;
 
@@ -356,31 +357,34 @@ class _PycMobileSshAppState extends State<PycMobileSshApp> {
             child: LayoutBuilder(
               builder: (ctx, constraints) {
                 final isWide = constraints.maxWidth >= 880;
-                return Scaffold(
-                  backgroundColor: palette.canvas,
-                  appBar: _buildAppBar(innerCtx, palette, isWide),
-                  bottomNavigationBar: isWide
-                      ? null
-                      : NavigationBar(
-                          backgroundColor: palette.surface,
-                          selectedIndex: _section.index,
-                          onDestinationSelected: (i) => setState(
-                            () => _section = ConsoleSection.values[i],
+                return TickerMode(
+                  enabled: !_calmMode,
+                  child: Scaffold(
+                    backgroundColor: palette.canvas,
+                    appBar: _buildAppBar(innerCtx, palette, isWide),
+                    bottomNavigationBar: isWide
+                        ? null
+                        : NavigationBar(
+                            backgroundColor: palette.surface,
+                            selectedIndex: _section.index,
+                            onDestinationSelected: (i) => setState(
+                              () => _section = ConsoleSection.values[i],
+                            ),
+                            destinations: ConsoleSection.values
+                                .map(
+                                  (s) => NavigationDestination(
+                                    icon: Icon(s.icon),
+                                    label: s.label,
+                                  ),
+                                )
+                                .toList(),
                           ),
-                          destinations: ConsoleSection.values
-                              .map(
-                                (s) => NavigationDestination(
-                                  icon: Icon(s.icon),
-                                  label: s.label,
-                                ),
-                              )
-                              .toList(),
-                        ),
-                  body: Row(
-                    children: <Widget>[
-                      if (isWide) _buildSidebar(palette),
-                      Expanded(child: _buildActiveView(innerCtx, palette)),
-                    ],
+                    body: Row(
+                      children: <Widget>[
+                        if (isWide) _buildSidebar(palette),
+                        Expanded(child: _buildActiveView(innerCtx, palette)),
+                      ],
+                    ),
                   ),
                 );
               },
@@ -417,13 +421,16 @@ class _PycMobileSshAppState extends State<PycMobileSshApp> {
             child: Icon(Icons.terminal_rounded, size: 17, color: p.onPrimary),
           ),
           const SizedBox(width: 10),
-          Text(
-            'PyCentric Mobile SSH Console',
-            style: TextStyle(
-              color: p.textPrimary,
-              fontSize: 15,
-              fontWeight: FontWeight.w700,
-              letterSpacing: -0.2,
+          Flexible(
+            child: Text(
+              isWide ? 'PyCentric Mobile SSH Console' : 'SSH Console',
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                color: p.textPrimary,
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                letterSpacing: -0.2,
+              ),
             ),
           ),
           if (isWide) ...<Widget>[
@@ -515,6 +522,15 @@ class _PycMobileSshAppState extends State<PycMobileSshApp> {
           icon: Icon(Icons.help_outline_rounded,
               color: p.textSecondary, size: 20),
           onPressed: () => showShortcutsDialog(context, p),
+        ),
+        IconButton(
+          tooltip: _calmMode ? 'Exit Calm Mode' : 'Enter Calm Mode',
+          icon: Icon(
+            _calmMode ? Icons.self_improvement : Icons.bolt,
+            color: _calmMode ? p.primary : p.textSecondary,
+            size: 20,
+          ),
+          onPressed: () => setState(() => _calmMode = !_calmMode),
         ),
         PopupMenuButton<PycThemeMode>(
           tooltip: 'Switch Theme',
